@@ -1,0 +1,16 @@
+{
+  "info": { "name": "Pedidos API" },
+  "item": [
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:5000/auth/login",
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"email\":\"admin@test.com\",\"password\":\"123456\" }"
+        }
+      }
+    }
+  ]
+}
